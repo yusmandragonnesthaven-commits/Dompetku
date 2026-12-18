@@ -1,0 +1,6 @@
+{
+  "name": "Dompetku",
+  "description": "Aplikasi pencatat keuangan pribadi dengan multi dompet, grafik, anggaran, target tabungan, transaksi berulang, kunci PIN terenkripsi, tempat sampah, 8 tema, serta pantauan Kurs & Emas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

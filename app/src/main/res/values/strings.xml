@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Dompetku</string>
+    <string name="app_tagline">Money Diary</string>
+    <string name="developer_credit">Dikembangkan oleh yusmanfz</string>
+    <string name="nav_home">Beranda</string>
+    <string name="nav_history">Riwayat</string>
+    <string name="nav_recap">Rekap</string>
+    <string name="nav_kurs_emas">Kurs &amp; Emas</string>
+    <string name="nav_menu">Menu</string>
+    <string name="action_add_tx">Catat transaksi</string>
+    <string name="action_edit_tx">Edit transaksi</string>
+    <string name="action_lock">Kunci</string>
+    <string name="action_sound">Efek suara</string>
+    <string name="action_hide_balance">Sembunyikan saldo</string>
+</resources>
